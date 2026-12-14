@@ -1,0 +1,27 @@
+{
+  "name": "dual-duplex-agent",
+  "version": "0.1.0",
+  "description": "Full-duplex conversational AI agent with hot-swappable realtime model adapters (OpenAI, Gemini, Qwen-Omni, Doubao)",
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch src/server.ts",
+    "start": "tsx src/server.ts",
+    "build": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "https-proxy-agent": "^9.1.0",
+    "opusscript": "^0.1.1",
+    "werift": "^0.28.0",
+    "ws": "^8.18.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "@types/ws": "^8.5.13",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2",
+    "vitest": "^2.1.8"
+  }
+}
